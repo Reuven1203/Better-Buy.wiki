@@ -4,7 +4,7 @@ Waiting for all participants, and inviting everyone to the GitHub project.
 
 ## 5:10 pm - 5: 30 pm
 
-# Overview of technologies and Project
+### Overview of technologies and Project
 
 Discussion of different technologies we can use for this project
 
@@ -21,12 +21,12 @@ ReadMe.txt
 Documents 
 Minutes 
 
-Notable discussions 
+### Notable discussions 
 Making sure everyone understands the concept of a branch in GitHub and that each person must create their own github branch.
 
 ## 5:30 pm - 5: 40 pm
 
-Brainstorming website ideas
+### Brainstorming website ideas
 
 An electronic store like BestBuy.
 An online shopping store like Amazon.
@@ -36,7 +36,7 @@ An additional discussion on Team name: TeamF.
 
 ## 5:40 pm - 5:45 PM pm 
 
-Finalizing type of Store 
+### Finalizing type of Store 
 
 Discussing different e-commerce websites for inspiration: Amazon, Walmart, BestBuy
 
@@ -48,7 +48,7 @@ Database required to store: Users Cart, Users Name, Users Password, etc.
 
 ## 5:55 pm - 6:05 pm 
 
-Assigning tasks to members and walkthrough on how to create Issues on GitHub
+### Assigning tasks to members and walkthrough on how to create Issues on GitHub
 
 Team went through a walkthrough of : 
 How to create a Tasks using Issues on GitHub.
@@ -61,13 +61,13 @@ Minutes (Anjali and William)
 
 ## 6:05 pm - 6:10 pm
 
-Discussion of past projects
+### Discussion of past projects
 
 Going over previous projects to understand how we should organize our GitHub. 
 
 https://github.com/hubjongit/soen341app: Their GitHub seems well structured, and would be a good template to follow. 
 
-Discussion on Meeting frequency
+### Discussion on Meeting frequency
 
 2 times per week
 Could also organize work sessions together, so we can ask questions to each other. 
@@ -80,7 +80,7 @@ William: Videotron
 
 ## 6:10 pm - 6:15 pm 
 
-Closing Remarks
+### Closing Remarks
 
 Making sure everyone knows their tasks.
 Final review on how GitHub should be structured.
