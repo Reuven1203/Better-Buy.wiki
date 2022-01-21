@@ -1,4 +1,4 @@
-### Welcome BetterBuy Wiki!
+### Welcome to the BetterBuy Wiki!
 
 This Wiki contains useful documentation on the progression of the BetterBuy. BetterBuy is a consumer electronic retailer that operates online! Our team consists of 7 amazing software engineering and computer science students. 
 
