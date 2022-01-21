@@ -9,20 +9,20 @@ Waiting for all participants, and inviting everyone to the GitHub project.
 Discussion of different technologies we can use for this project
 
 * Laravel involves a bit of front end development and a bit of backend development.
-* For front end technologies we can use HTML and Javascript 
+* For front end technologies we can use HTML and JavaScript 
 * For backend work we can use PHP and Laravel.
 * We might also use Bootstrap
 
 Discussion of Grading Rubric
 
-> Discussion of Roles:
-> 2-3 people per role
-> > 1. ReadMe.txt 
-> > 2. Documents 
-> > 3. Minutes 
+Discussion of Roles:
+   2-3 people per role
+      1. ReadMe.txt 
+      2. Documents 
+      3. Minutes 
 
 ### Notable discussions 
-Making sure everyone understands the concept of a branch in GitHub and that each person must create their own github branch.
+Making sure everyone understands the concept of a branch in GitHub and that each person must create their own GitHub branch.
 
 ## 5:30 pm - 5: 40 pm
 
