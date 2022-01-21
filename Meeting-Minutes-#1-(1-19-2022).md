@@ -8,9 +8,9 @@ Waiting for all participants, and inviting everyone to the GitHub project.
 
 Discussion of different technologies we can use for this project
 
-* Laravel involves a bit of front end development and a bit of backend development.
-* For front end technologies we can use HTML and JavaScript 
-* For backend work we can use PHP and Laravel.
+* Laravel involves a bit of front-end development and a bit of backend development.
+* For frontend technologies we can use HTML and JavaScript 
+* For backend work, we can use PHP and Laravel.
 * We might also use Bootstrap
 
 Discussion of Grading Rubric
@@ -31,7 +31,7 @@ Making sure everyone understands the concept of a branch in GitHub and that each
 * An electronic store like BestBuy.
 * An online shopping store like Amazon.
 * Different users: customer, seller, admin.
-An additional discussion on Team name: TeamF. 
+An additional discussion on Team name: Team F. 
 
 
 ## 5:40 pm - 5:45 PM pm 
@@ -41,7 +41,7 @@ An additional discussion on Team name: TeamF.
 Discussing different e-commerce websites for inspiration: Amazon, Walmart, BestBuy
 
 * Amazon is too broad and complicated
-* Team decided on to design a tech e-commerce similar to BestBuy
+* Team decided to design a tech e-commerce similar to BestBuy
 
 Dissecting the BestBuy website:
 * What required backend and frontend work for BestBuy’s website. (Backend: Account, Cart, etc. Frontend: Displayed products) 
@@ -52,7 +52,7 @@ Dissecting the BestBuy website:
 ### Assigning tasks to members and walkthrough on how to create Issues on GitHub
 
 Team went through a walkthrough of : 
-* How to create a Tasks using Issues on GitHub.
+* How to create a Task using Issues on GitHub.
 * How to assign a person to an Issue. 
 
 Issues Assigned: 
@@ -75,7 +75,7 @@ Going over previous projects to understand how we should organize our GitHub.
 
 ## 5:55 pm - 6:00 pm 
 
-Short discussion on our past internships. 
+A short discussion on our past internships. 
 
 * Anjali: Lockheed Martin
 * Alex & Micheal: Air Canada
