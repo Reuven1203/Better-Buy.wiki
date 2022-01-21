@@ -16,10 +16,10 @@ Discussion of different technologies we can use for this project
 Discussion of Grading Rubric
 
 Discussion of Roles:
-   2-3 people per role
-      1. ReadMe.txt 
-      2. Documents 
-      3. Minutes 
+* 2-3 people per role
+1. ReadMe.txt 
+1. Documents 
+1. Minutes 
 
 ### Notable discussions 
 Making sure everyone understands the concept of a branch in GitHub and that each person must create their own GitHub branch.
@@ -42,9 +42,10 @@ Discussing different e-commerce websites for inspiration: Amazon, Walmart, BestB
 
 * Amazon is too broad and complicated
 * Team decided on to design a tech e-commerce similar to BestBuy
-> Dissecting the BestBuy website:
-*  > > What required backend and frontend work for BestBuy’s website. (Backend: Account, Cart, etc. Frontend: Displayed products) 
-*  > > Database required to store: Users Cart, Users Name, Users Password, etc.
+
+Dissecting the BestBuy website:
+* What required backend and frontend work for BestBuy’s website. (Backend: Account, Cart, etc. Frontend: Displayed products) 
+* Database required to store: Users Cart, Users Name, Users Password, etc.
 
 ## 5:55 pm - 6:05 pm 
 
@@ -73,10 +74,12 @@ Going over previous projects to understand how we should organize our GitHub.
 * Could also organize work sessions together, so we can ask questions to each other. 
 
 ## 5:55 pm - 6:00 pm 
-* Short discussion on our past internships. 
-* > Anjali: Lockheed Martin
-* > Alex & Micheal: Air Canada
-* > William: Videotron 
+
+Short discussion on our past internships. 
+
+* Anjali: Lockheed Martin
+* Alex & Micheal: Air Canada
+* William: Videotron 
 
 ## 6:10 pm - 6:15 pm 
 
