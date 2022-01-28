@@ -5,7 +5,7 @@
 * [Home](https://github.com/Reuven1203/TeamF_SOEN341Project2022/wiki)
 
 
-**Minutes**
+**Meeting Minutes**
 
 * [Meeting Minutes #1 (Sprint #1)](https://github.com/Reuven1203/TeamF_SOEN341Project2022/wiki/Meeting-Minutes-%231-(1.19.2022))
 * [Meeting Minutes #2 (Sprint #1)](https://github.com/Reuven1203/TeamF_SOEN341Project2022/wiki/Meeting-Minutes-%232-(1.26.2022))
