@@ -24,7 +24,7 @@ Quick overview of what was discussed the past 5 minutes for the members who just
 
 Reuven will be our Team Leader. 
 
-All that is missing is sub user stories. Alex gives examples of sub user stories: _Create a Register page, Create a Log-in page, Create a login page, etc._
+All that is missing is sub user stories. Alex gives examples of sub user stories: _Create a Register page, Create a Log-in page, Create an item page, etc._
 
 ## 8:10pm - 8:15pm
 
