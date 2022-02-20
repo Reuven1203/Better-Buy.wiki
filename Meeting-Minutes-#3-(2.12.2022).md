@@ -24,10 +24,10 @@ Task Ideas
 Making sure everyone can download Composer and Node JS
 
 Key Discussion Questions
-* 1. What does the document mean by “reference”? 
-* 2. Where do we show the weight's story points? 
-* 3. Do we need a scrum master? 
-* 4. How many user stories do we need to implement and how many tasks? 
+ 1. What does the document mean by “reference”? 
+ 2. Where do we show the weight's story points? 
+ 3. Do we need a scrum master? 
+ 4. How many user stories do we need to implement and how many tasks? 
 
 ## 6:00pm-6:05pm
 Closing notes
