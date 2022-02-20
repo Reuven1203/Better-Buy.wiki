@@ -7,7 +7,7 @@ Discussion on clarifications from TA and creating tasks.
 
 _Task Breakdown:_
 
-* Create Register Page: linking user story on github
+* Create Register Page
 * Create Login Page 
 * Create Item Description
 * Create Static Layout 
