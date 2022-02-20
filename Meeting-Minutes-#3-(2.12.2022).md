@@ -9,7 +9,7 @@ Discussion focus: choosing 2 user stories
 _Suggestions:_
 
 * As a customer I want to browse for available items. 
-* As a customer I want to manage my profile
+* As a customer I want to manage my profile.
 
 More specific ideas
 * As a customer, I want to be able to create an account because I want to save my information for future log in.
@@ -30,4 +30,4 @@ Key Discussion Questions
 
 ## 6:00pm-6:05pm
 Closing notes
-* Speak to TA for questions and concerns
+* Speak to TA for questions and concerns.
