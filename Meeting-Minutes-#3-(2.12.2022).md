@@ -5,7 +5,9 @@ Waiting for all participants.
 Going over Sprint #2 grading scheme
 
 Discussion focus: choosing 2 user stories
-_Suggestions_
+
+_Suggestions:_
+
 * As a customer I want to browse for available items. 
 * As a customer I want to manage my profile
 
@@ -21,7 +23,6 @@ Created Issue on Github.
 Making sure everyone can download Composer and Node JS
 
 Key Discussion Questions
-_As the TA:_ 
 * 1. What does the document mean by “reference”? 
 * 2. Where do we show the weight's story points? 
 * 3. Do we need a scrum master? 
