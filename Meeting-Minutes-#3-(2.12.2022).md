@@ -16,8 +16,9 @@ More specific ideas
 * As a customer, I want to be able to browse items so that I can look for items that interest me.
 
 ## 5:30-6:00pm
-Created Issue on Github.
-* Task Ideas
+Created Issue's on Github.
+
+Task Ideas
 * Create static layout for pages
 
 Making sure everyone can download Composer and Node JS
