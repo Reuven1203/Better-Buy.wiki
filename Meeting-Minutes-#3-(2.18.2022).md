@@ -5,7 +5,7 @@ Waiting for all participants
 
 **Discussion on Tasks**
 
-_Task Breakdown: _
+_Task Breakdown:_
 
 * Create Register Page: linking user story on github
 * Create Login Page 
@@ -15,11 +15,11 @@ _Task Breakdown: _
 * Category navigation feature
 
 ## 5:30pm-5:40pm
-_Prioritizing and Assigning tasks to everyone: _
+_Prioritizing and Assigning tasks to everyone:_
 * Create Register Page - Jonathan, Adir, Reuven
 * Create Login Page - Jonathan, Adir, Reuven
 * Edit Profile - Michael and Alex
 * Create Static Layout - William and Anjali 
 
 ## Closing Notes
-    Start working on these tasks for the week and we will adjust our tasks as we progress.
+* Start working on these tasks for the week and we will adjust our tasks as we progress.
