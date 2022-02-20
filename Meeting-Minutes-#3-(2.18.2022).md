@@ -16,7 +16,7 @@ _Task Breakdown:_
 
 ## 5:30pm-5:40pm
 
-Prioritizing and Assigning tasks to everyone:
+Prioritizing and assigning tasks to everyone:
 
 * Create Register Page - Jonathan, Adir, Reuven
 * Create Login Page - Jonathan, Adir, Reuven
