@@ -1,9 +1,9 @@
 ## 5:00pm-5:05pm
-Waiting for all participants
+Waiting for all participants.
 
 ## 5:05pm-5:30pm
 
-**Discussion on Tasks**
+Discussion on clarifications from TA and creating tasks. 
 
 _Task Breakdown:_
 
@@ -15,7 +15,9 @@ _Task Breakdown:_
 * Category navigation feature
 
 ## 5:30pm-5:40pm
-_Prioritizing and Assigning tasks to everyone:_
+
+Prioritizing and Assigning tasks to everyone:
+
 * Create Register Page - Jonathan, Adir, Reuven
 * Create Login Page - Jonathan, Adir, Reuven
 * Edit Profile - Michael and Alex
