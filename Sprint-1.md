@@ -1,3 +1,4 @@
+# Documentation
 ## Cover Page
     Website: BetterBuy
     Course: SOEN 341 Section S
