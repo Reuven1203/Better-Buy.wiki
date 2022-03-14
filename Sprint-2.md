@@ -1,3 +1,4 @@
+[Sprint 2.docx](https://github.com/Reuven1203/TeamF_SOEN341Project2022/files/8241178/Sprint.2.docx)
 ### Cover Page
     Website: BetterBuy
     Course: SOEN 341 Section S
