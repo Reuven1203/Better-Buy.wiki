@@ -1,7 +1,7 @@
 ## Cover Page
     Website: BetterBuy
     Course: SOEN 341 Section S
-    Instuctor: Joumana Dargham
+    Instructor: Joumana Dargham
     Group: F
     Members: Adir Ben-David 40190551 - (beezzyy), 
              Jonathan Abitbol 40190550 - (yoniabitbol), 
