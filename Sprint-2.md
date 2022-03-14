@@ -16,7 +16,7 @@
     To access the GitHub repository for BetterBuy, navigate to the following link -> https://github.com/Reuven1203/TeamF_SOEN341Project2022
     From there, you will be able to view the source code for the project, the user stories, and wiki pages with more information.
 
-### Users Stories
+### User Stories
     2 User Stories to be implemented (1 fully/almost finished and 1 with progress shown) in Sprint 2:
         - As a customer, I want to be able to create and manage my account because I want to save or change my information for future logins (#27)
         - As a customer, I want to be able to browse items so that I can look for items that interest me. (#29)
