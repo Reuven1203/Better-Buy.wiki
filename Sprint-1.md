@@ -153,6 +153,8 @@ A short discussion on our past internships.
 Making sure everyone knows their tasks.
 Final review on how GitHub should be structured.
 
+***
+
 ## Meeting Minutes #2 (1.26.2022)
 ## 8:00pm - 8:05pm
 
