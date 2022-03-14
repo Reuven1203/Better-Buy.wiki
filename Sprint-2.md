@@ -84,3 +84,73 @@
 	A lot more elaboration will be added to the user stories such as deeper explanations, breakdowns of what needs to be done, and how it will be done in the code.
 	These will also include more details on testing to ensure code quality.
 	The integration of Travis or a different build platform will also happen in this sprint.
+
+# Meeting Minutes 
+## Meeting Minutes #3 (2.12.2022)
+## 5:00pm-5:05pm
+Waiting for all participants.
+
+## 5:05pm-5:30pm 
+Going over Sprint #2 grading scheme
+
+Discussion focus: choosing 2 user stories
+
+_Suggestions:_
+
+* As a customer I want to browse for available items. 
+* As a customer I want to manage my profile.
+
+More specific ideas
+* As a customer, I want to be able to create an account because I want to save my information for future log in.
+* As a customer, I want to be able to browse items so that I can look for items that interest me.
+
+## 5:30-6:00pm
+Created Issue's on Github.
+
+Task Ideas
+* Create static layout for pages
+
+Making sure everyone can download Composer and Node JS
+
+Key Discussion Questions
+ 1. What does the document mean by “reference”? 
+ 2. Where do we show the weight's story points? 
+ 3. Do we need a scrum master? 
+ 4. How many user stories do we need to implement and how many tasks? 
+
+## 6:00pm-6:05pm
+Closing notes
+* Speak to TA for questions and concerns.
+
+***
+
+## Meeting Minutes #4 (2.18.2022)
+
+## 5:00pm-5:05pm
+Waiting for all participants.
+
+## 5:05pm-5:30pm
+
+Discussion on clarifications from TA and creating tasks. 
+
+_Task Breakdown:_
+
+* Create Register Page
+* Create Login Page 
+* Create Item Description
+* Create Static Layout 
+* “Edit Profile” Features.
+* Category navigation feature
+
+## 5:30pm-5:40pm
+
+Prioritizing and assigning tasks to everyone:
+
+* Create Register Page - Jonathan, Adir, Reuven
+* Create Login Page - Jonathan, Adir, Reuven
+* Edit Profile - Michael and Alex
+* Create Static Layout - William and Anjali 
+
+## Closing Notes
+* Start working on these tasks for the week and we will adjust our tasks as we progress.
+
