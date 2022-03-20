@@ -71,13 +71,25 @@
 
 ### Task Breakdown
     Adir Ben-David 40190551 - (beezzyy) 
-        - 
+        - Worked on Managing your profile (Core Feature #60)
+        - Worked on the customer page (User Story #56)
+        - Worked on the admin page (User Story #63)
+        - Worked on the seller page (User Story #62)
+        - Worked on the functionalities of an admin (Task #76 #77) 
 
     Jonathan Abitbol 40190550 - (yoniabitbol)
-        - 
+        - Worked on Managing your profile (Core Feature #60)
+        - Worked on the customer page (User Story #56)
+        - Worked on the admin page (User Story #63)
+        - Worked on the seller page (User Story #62)
+        - Worked on the functionalities of an admin (Task #76 #77)
 
     Reuven Ostrofsky 40188881 - (reuven1203)
-        - 
+        - Worked on Managing your profile (Core Feature #60)
+        - Worked on the customer page (User Story #56)
+        - Worked on the admin page (User Story #63)
+        - Worked on the seller page (User Story #62)
+        - Worked on the functionalities of an admin (Task #76 #77)
 
     Michael Roubeiz 40170491 - (mikeflof)
         - Worked on Browsing for available items (Core Feature #59) (User Story #55)
