@@ -132,7 +132,8 @@
 
 ### Plan for Sprint 4
 	The plan for Sprint 4 will be to finish up the website and have everything ready for the final presentation. 
-        We will be implementing the last Core Feature (Adding items to the shopping cart) and performing tests on the website to ensure quality.
+        We will be implementing the last Core Feature (Adding items to the shopping cart) and performing tests on the website to ensure quality. 
+        Do the last coding that need to be done so the website is complete.
 
 # Meeting Minutes 
 ## Meeting Minutes #5 03/18/2022
