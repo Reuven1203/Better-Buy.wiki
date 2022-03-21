@@ -31,14 +31,12 @@
         1. Say a user was looking for to purchase a phone and they are on the phone category page.
         2. When they click on the phone they would like to get info on, a window (modal) will pop-up with more info. If the window does not pop-up then the item has not been properly linked.
         3. The window will display the **info** of the item in more detail and the user will be able to make a decision on that item.
-        Alternative: If the info doesn't display when clicking the item, attempt to go to the homepage of the website and see if the item is displayed there.
 
     (#55) - As a customer, I want to able to browse Items so that I can look for items that interest me.
         1. If the user would like to browse items on the website, they will look towards the navbar, hover over **Shop**, and click on **Shop Category**.
         2. After clicking on **Shop Category**, the user should be directed to the category page where they will be able to view multiple categories (Phones, Tablets, Laptops). If this does not direct them to that page then there is an error.
         3. Now they will be able to select the category they will like to browse. If they select laptops for example and the page is not redirected to the laptops page with the list of laptops then an error has occurred.
         4. The final result will be able to go to any category and view all items.
-        Alternative: Go to the homepage of the website and browse a selection of items there.
 
     (#56) - As a customer, I want to be able to create and manage my account because I want to save or change my information for future logins.
         1. The user will navigate to the "Register" page to register for an account for the website.
@@ -53,7 +51,6 @@
         1. Say a user was looking for to purchase a phone and they are on the phone category page.
         2. When they click on the phone they would like to get info on, a window (modal) will pop-up with more info. If the window does not pop-up then the item has not been properly linked.
         3. The window will display the **price** of the item in more detail and the user will be able to make a decision on that item.
-        Alternative: If the price doesn't display when clicking the item, attempt to go to the homepage of the website and see if the price of the item is displayed there.
 
     (#62) - As a seller, I want to add and manage my items for sale so that customers can see my products.
         1. 
@@ -67,6 +64,8 @@
         3. All of the seller's product will be listed on the page and the will be able to click on the item he desires to advertise.
         4. Once the desired product is selected, the user can click submit to sponsor the product.
         5. The product will now appear on the front page under the "Sponsored Product" section.
+
+
 
 
 
@@ -136,25 +135,32 @@
         We will be implementing the last Core Feature (Adding items to the shopping cart) and performing tests on the website to ensure quality.
 
 # Meeting Minutes 
-## Meeting Minutes #5
-03/18/2022
-1:00 - 1:30
+## Meeting Minutes #5 03/18/2022
+
+***
+
+### 1:00 - 1:30
 Created our user Stories for Sprint #3
    1. As a seller, I want to post advertisements for my products so that customers can see and buy my products
    2. As an Admin, I want to manage users’ and sellers’ profile so that I can monitor all accounts and products
    3. As a seller, I want to add and manage mu items for sale so that customers can see my products
 
-1:30-1:45 
+***
+
+### 1:30-1:45 
 Discussed about Core Features:
 
  Core Feature: 
               1. Sellers posting ad about products on the application 
               2. Managing your profile
-1:45-1:55
+
+***
+
+### 1:45-1:55
 Closing Remarks:
               Everyone should create their own tasks.
 
-1:55-2:30
+### 1:55-2:30
               Walkthrough to show everyone how to access the website from the server. 
               
 
