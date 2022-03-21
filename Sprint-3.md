@@ -59,7 +59,16 @@
         1. 
 
     (#64) - As a seller, I want to post advertisements for my products so that customers can see and buy my products.
-        1. 
+        1. The user will need to be signed in as a seller to advertise their product.
+        2. The user will need to navigate to the "Sponsor Product" page to sponsor their product on the front page of the website.
+        3. All of the seller's product will be listed on the page and the will be able to click on the item he desires to advertise.
+        4. Once the desired product is selected, the user can click submit to sponsor the product.
+        5. The product will now appear on the front page under the "Sponsored Product" section.
+
+
+
+
+
 
 ### Core Features
     ## PHP Unit Tests
@@ -114,7 +123,11 @@
         - Worked on Creating Dynamic Page for Seller Listing
 
     William Au 40133101 - (williamau8985)
-        -
+        - Worked on Static Page for Sponsored Products 
+        - Worked on Static Sponsored Products Section on Home Page
+        - Worked on Static Meeting Minutes
+        - Worked on the acceptance test for the Sponsored Products
+
 
 
 ### Plan for Sprint 4
@@ -123,3 +136,26 @@
 
 # Meeting Minutes 
 ## Meeting Minutes #5
+03/18/2022
+1:00 - 1:30
+Created our user Stories for Sprint #3
+   1. As a seller, I want to post advertisements for my products so that customers can see and buy my products
+   2. As an Admin, I want to manage users’ and sellers’ profile so that I can monitor all accounts and products
+   3. As a seller, I want to add and manage mu items for sale so that customers can see my products
+
+1:30-1:45 
+Discussed about Core Features:
+
+ Core Feature: 
+              1. Sellers posting ad about products on the application 
+              2. Managing your profile
+1:45-1:55
+Closing Remarks:
+              Everyone should create their own tasks.
+
+1:55-2:30
+              Walkthrough to show everyone how to access the website from the server. 
+              
+
+
+                
