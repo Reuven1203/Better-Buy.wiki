@@ -107,7 +107,11 @@
         - Worked on the modals for the item descriptions (Task #65 - #66)
 
     Anjali Bhardwaj 40170314 - (anjalibhardwaj1)
-        - 
+        - Worked on Meeting Minutes 
+        - Create Static Sponsored Products Section on Home Page 
+        - Worked on Static Page for Seller Listing
+        - Worked on Creating Dynamic Page Sponsored Products 
+        - Worked on Creating Dynamic Page for Seller Listing
 
     William Au 40133101 - (williamau8985)
         -
