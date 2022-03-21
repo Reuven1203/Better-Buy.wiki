@@ -139,7 +139,7 @@
 
 ***
 
-### 1:00 - 1:30
+## 1:00 - 1:30
 Created our user Stories for Sprint #3
    1. As a seller, I want to post advertisements for my products so that customers can see and buy my products
    2. As an Admin, I want to manage users’ and sellers’ profile so that I can monitor all accounts and products
@@ -147,7 +147,7 @@ Created our user Stories for Sprint #3
 
 ***
 
-### 1:30-1:45 
+## 1:30-1:45 
 Discussed about Core Features:
 
  Core Feature: 
@@ -156,12 +156,13 @@ Discussed about Core Features:
 
 ***
 
-### 1:45-1:55
-Closing Remarks:
-              Everyone should create their own tasks.
+## 1:45-1:55
+### Closing Remarks:
+Everyone should create their own tasks.
 
-### 1:55-2:30
-              Walkthrough to show everyone how to access the website from the server. 
+## 1:55-2:30
+
+Walkthrough to show everyone how to access the website from the server. 
               
 
 
