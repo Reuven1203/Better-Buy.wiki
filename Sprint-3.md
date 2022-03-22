@@ -64,9 +64,6 @@
         3. Upon clicking on the 'Products' button, you will be presented with a table containing all of the individual products listed on the website, including name, price, stock number, image and two buttons 'Edit' and 'Delete'. The 'Delete' button will remove a product from the table and completely from the database, and the 'Edit' button will bring you to a page to alter attributes of the product. On top of the table is a big green button named 'Add Product' which will add a product to the table and database. If you do not have permission to execute you will see an error.
         4. Upon clicking on the 'Users' button, you will be presented with a table containing all of the individual users listed on the website, including name, email, role, and two buttons 'Edit' and 'Delete'. The 'Delete' button will remove a user from the table and completely from the database, and the 'Edit' button will bring you to a page to alter attributes of the user. If you do not have permission to execute you will see an error.
 
-       
-
-
     (#64) - As a seller, I want to post advertisements for my products so that customers can see and buy my products.
         1. The user will need to be signed in as a seller to advertise their product.
         2. The user will need to navigate to the "Sponsor Product" page to sponsor their product on the front page of the website.
