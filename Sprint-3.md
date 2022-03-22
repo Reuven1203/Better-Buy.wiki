@@ -53,7 +53,10 @@
         3. The window will display the **price** of the item in more detail and the user will be able to make a decision on that item.
 
     (#62) - As a seller, I want to add and manage my items for sale so that customers can see my products.
-        1. 
+        1. After logging into your seller account, click your username on the top right to add products to your store. If nothing happens when clicking your username then there was an error.
+        2. After that click on 'Products' to view the product list, then click 'Add Product'. 
+        3. When entering the Name, Brand, Price, Image, Stock, Description, and Category of the product, all fields must be filled and the price field must have a number. If not, an error message will appear. Click 'Create' to add the product.
+        4. You will also be able to edit products and delete them. When deleting them, they will disappear from the list and when editing them, the changes will appear after saving them.
 
     (#63) - As an Admin, I want to manage users' and sellers' profile so that I can monitor all accounts and products.
         1. 
