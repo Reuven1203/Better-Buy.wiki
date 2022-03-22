@@ -59,7 +59,13 @@
         4. You will also be able to edit products and delete them. When deleting them, they will disappear from the list and when editing them, the changes will appear after saving them.
 
     (#63) - As an Admin, I want to manage users' and sellers' profile so that I can monitor all accounts and products.
-        1. 
+        1. After logging into the admin account, click on admin username on the top right to arrive on the admin profile management page. If nothing happens when clicking your username then there was an error.
+        2. When on the admin profile page, two buttons will be presented on the top left of the screen right next to the BetterBuy logo, one saying 'Products' and one saying 'Users'. If not, you do not have permission to view these pages and you will only see the pages your account type is meant to see.
+        3. Upon clicking on the 'Products' button, you will be presented with a table containing all of the individual products listed on the website, including name, price, stock number, image and two buttons 'Edit' and 'Delete'. The 'Delete' button will remove a product from the table and completely from the database, and the 'Edit' button will bring you to a page to alter attributes of the product. On top of the table is a big green button named 'Add Product' which will add a product to the table and database. If you do not have permission to execute you will see an error.
+        4. Upon clicking on the 'Users' button, you will be presented with a table containing all of the individual users listed on the website, including name, email, role, and two buttons 'Edit' and 'Delete'. The 'Delete' button will remove a user from the table and completely from the database, and the 'Edit' button will bring you to a page to alter attributes of the user. If you do not have permission to execute you will see an error.
+
+       
+
 
     (#64) - As a seller, I want to post advertisements for my products so that customers can see and buy my products.
         1. The user will need to be signed in as a seller to advertise their product.
