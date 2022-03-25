@@ -37,7 +37,7 @@
 | 3 | The window will display the **info** of the item in more detail and the user will be able to make a decision on that item. | | |
 
     (#55) - As a customer, I want to able to browse Items so that I can look for items that interest me.
-[#55]((https://github.com/Reuven1203/TeamF_SOEN341Project2022/issues/55))
+[#55](https://github.com/Reuven1203/TeamF_SOEN341Project2022/issues/55)
 
 | No. | Acceptance Requirements | Results | Pass/Fail | Tester |
 | --------------- | --------------- | --------------- | --------------- | --------------- | 
@@ -47,7 +47,7 @@
 | 4 | The final result will be able to go to any category and view all items. | | |
 
     (#56) - As a customer, I want to be able to create and manage my account because I want to save or change my information for future logins.
-[#56]((https://github.com/Reuven1203/TeamF_SOEN341Project2022/issues/56))
+[#56](https://github.com/Reuven1203/TeamF_SOEN341Project2022/issues/56)
 
 | No. | Acceptance Requirements | Results | Pass/Fail | Tester |
 | --------------- | --------------- | --------------- | --------------- | --------------- | 
@@ -60,7 +60,7 @@
 | 7 | If they click to view their profile, they will get the chance to change their password by entering a password that meets the requirements. | | |
 
     (#57) - As a user, I want to see the price of the item once I select it.
-[#57]((https://github.com/Reuven1203/TeamF_SOEN341Project2022/issues/57))
+[#57](https://github.com/Reuven1203/TeamF_SOEN341Project2022/issues/57)
 
 | No. | Acceptance Requirements | Results | Pass/Fail | Tester |
 | --------------- | --------------- | --------------- | --------------- | --------------- | 
@@ -69,7 +69,7 @@
 | 3 | The window will display the **price** of the item in more detail and the user will be able to make a decision on that item. | | |
 
     (#62) - As a seller, I want to add and manage my items for sale so that customers can see my products.
-[#62]((https://github.com/Reuven1203/TeamF_SOEN341Project2022/issues/62))
+[#62](https://github.com/Reuven1203/TeamF_SOEN341Project2022/issues/62)
 
 | No. | Acceptance Requirements | Results | Pass/Fail | Tester |
 | --------------- | --------------- | --------------- | --------------- | --------------- | 
@@ -79,7 +79,7 @@
 | 4 | You will also be able to edit products and delete them. When deleting them, they will disappear from the list and when editing them, the changes will appear after saving them. | | |
 
     (#63) - As an Admin, I want to manage users' and sellers' profile so that I can monitor all accounts and products.
-[#63]((https://github.com/Reuven1203/TeamF_SOEN341Project2022/issues/63))
+[#63](https://github.com/Reuven1203/TeamF_SOEN341Project2022/issues/63)
 
 | No. | Acceptance Requirements | Results | Pass/Fail | Tester |
 | --------------- | --------------- | --------------- | --------------- | --------------- | 
@@ -89,7 +89,7 @@
 | 4 | Upon clicking on the 'Users' button, you will be presented with a table containing all of the individual users listed on the website, including name, email, role, and two buttons 'Edit' and 'Delete'. The 'Delete' button will remove a user from the table and completely from the database, and the 'Edit' button will bring you to a page to alter attributes of the user. If you do not have permission to execute you will see an error. | | |
 
     (#64) - As a seller, I want to post advertisements for my products so that customers can see and buy my products.
-[#64]((https://github.com/Reuven1203/TeamF_SOEN341Project2022/issues/64))
+[#64](https://github.com/Reuven1203/TeamF_SOEN341Project2022/issues/64)
 
 | No. | Acceptance Requirements | Results | Pass/Fail | Tester |
 | --------------- | --------------- | --------------- | --------------- | --------------- | 
