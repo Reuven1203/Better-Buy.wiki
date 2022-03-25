@@ -27,16 +27,38 @@
 
 ### Acceptance Test Suites
 
-    (#37) - As a user, I want to be able to see the description of an item once I select it so that I can learn more about the item.
+(#37) - As a user, I want to be able to see the description of an item once I select it so that I can learn more about the item.
+|No.|Acceptance Requirements|Results|Pass/Fail|Tester|
+| --- | --- |
+|1|P|P|P|
+|1|P|P|P|
+|1|P|P|P|
+   
         1. Say a user was looking for to purchase a phone and they are on the phone category page.
         2. When they click on the phone they would like to get info on, a window (modal) will pop-up with more info. If the window does not pop-up then the item has not been properly linked.
         3. The window will display the **info** of the item in more detail and the user will be able to make a decision on that item.
+
+
+(#37) - As a user, I want to be able to see the description of an item once I select it so that I can learn more about the item.
+|No.|Acceptance Requirements|Results|Pass/Fail|Tester|
+| --- | --- |
+|1|P|P|P|
+|1|P|P|P|
+|1|P|P|P|
 
     (#55) - As a customer, I want to able to browse Items so that I can look for items that interest me.
         1. If the user would like to browse items on the website, they will look towards the navbar, hover over **Shop**, and click on **Shop Category**.
         2. After clicking on **Shop Category**, the user should be directed to the category page where they will be able to view multiple categories (Phones, Tablets, Laptops). If this does not direct them to that page then there is an error.
         3. Now they will be able to select the category they will like to browse. If they select laptops for example and the page is not redirected to the laptops page with the list of laptops then an error has occurred.
         4. The final result will be able to go to any category and view all items.
+
+
+(#37) - As a user, I want to be able to see the description of an item once I select it so that I can learn more about the item.
+|No.|Acceptance Requirements|Results|Pass/Fail|Tester|
+| --- | --- |
+|1|P|P|P|
+|1|P|P|P|
+|1|P|P|P|
 
     (#56) - As a customer, I want to be able to create and manage my account because I want to save or change my information for future logins.
         1. The user will navigate to the "Register" page to register for an account for the website.
@@ -47,11 +69,26 @@
         6. In the case that they forgot their password, they can reset it by clicking "Forgot Password" and entering their email.
         7. If they click to view their profile, they will get the chance to change their password by entering a password that meets the requirements.
 
+
+(#37) - As a user, I want to be able to see the description of an item once I select it so that I can learn more about the item.
+|No.|Acceptance Requirements|Results|Pass/Fail|Tester|
+| --- | --- |
+|1|P|P|P|
+|1|P|P|P|
+|1|P|P|P|
+
     (#57) - As a user, I want to see the price of the item once I select it.
         1. Say a user was looking for to purchase a phone and they are on the phone category page.
         2. When they click on the phone they would like to get info on, a window (modal) will pop-up with more info. If the window does not pop-up then the item has not been properly linked.
         3. The window will display the **price** of the item in more detail and the user will be able to make a decision on that item.
 
+
+(#37) - As a user, I want to be able to see the description of an item once I select it so that I can learn more about the item.
+|No.|Acceptance Requirements|Results|Pass/Fail|Tester|
+| --- | --- |
+|1|P|P|P|
+|1|P|P|P|
+|1|P|P|P|
     (#62) - As a seller, I want to add and manage my items for sale so that customers can see my products.
         1. After logging into your seller account, click your username on the top right to add products to your store. If nothing happens when clicking your username then there was an error.
         2. After that click on 'Products' to view the product list, then click 'Add Product'. 
