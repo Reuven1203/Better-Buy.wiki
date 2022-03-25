@@ -186,6 +186,7 @@ Discussed about Core Features:
  Core Feature: 
               1. Sellers posting ad about products on the application 
               2. Managing your profile
+              3. Browsing for available items
 
 ***
 
