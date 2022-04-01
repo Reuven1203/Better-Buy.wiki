@@ -14,4 +14,5 @@
 
 **Burndown Chart**
 
-* [Burndown Chart](http://radekstepan.com/burnchart/#!/Reuven1203/TeamF_SOEN341Project2022)
+* [Burndown Chart](https://github.com/Reuven1203/TeamF_SOEN341Project2022/wiki/Burndown-Chart)
+
