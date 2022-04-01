@@ -11,3 +11,7 @@
 * [Sprint #2](https://github.com/Reuven1203/TeamF_SOEN341Project2022/wiki/Sprint-2)
 * [Sprint #3](https://github.com/Reuven1203/TeamF_SOEN341Project2022/wiki/Sprint-3)
 * [Sprint #4](https://github.com/Reuven1203/TeamF_SOEN341Project2022/wiki/Sprint-4)
+
+**Burndown Chart**
+
+http://radekstepan.com/burnchart/#!/Reuven1203/TeamF_SOEN341Project2022
