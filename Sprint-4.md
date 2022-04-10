@@ -29,13 +29,22 @@
 
 ### Task Breakdown
     Adir Ben-David 40190551 - (beezzyy) 
-        - 
+        - Create Custom Cart Page Matching Theme
+        - Enforce User Login Before Cart Can be Used
+        - Individual Cart Assigned by ID per User
+        - Cart Logic between Model/View/Controller
 
     Jonathan Abitbol 40190550 - (yoniabitbol)
-        - 
+        - Create Custom Cart Page Matching Theme
+        - Enforce User Login Before Cart Can be Used
+        - Individual Cart Assigned by ID per User
+        - Cart Logic between Model/View/Controller
 
     Reuven Ostrofsky 40188881 - (reuven1203)
-        - 
+        - Create Custom Cart Page Matching Theme
+        - Enforce User Login Before Cart Can be Used
+        - Individual Cart Assigned by ID per User
+        - Cart Logic between Model/View/Controller
 
     Michael Roubeiz 40170491 - (mikeflof)
         -
