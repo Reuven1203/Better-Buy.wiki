@@ -28,7 +28,9 @@
 
 ### Acceptance Test Suites
 
-
+### Continuous Integration
+https://github.com/semaphoreci-demos
+Using Semaphore CI/CD Demos
 
 
 
