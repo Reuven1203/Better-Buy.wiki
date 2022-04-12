@@ -17,6 +17,11 @@
     From there, you will be able to view the source code for the project, the user stories, and wiki pages with more information.
 
 ### Core Features
+1 core feature was completed in Sprint 4:
+    - Adding items to the shopping cart
+
+### Additional Feature
+    - Security for user accounts (2 factor authentication, displaying of user sessions (log-ins))
 
 ### User Story Points
     The scale that we will be using when assigning story points is [1, 2, 3, 5, 8, 13, 21].
@@ -60,7 +65,6 @@
 
 
 
-### Plan for Sprint 4
 	
 
 # Meeting Minutes 
