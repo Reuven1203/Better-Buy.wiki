@@ -17,8 +17,8 @@
     From there, you will be able to view the source code for the project, the user stories, and wiki pages with more information.
 
 ### Core Features
-1 core feature was completed in Sprint 4:
-    - Adding items to the shopping cart
+    1 core feature was completed in Sprint 4:
+        - Adding items to the shopping cart
 
 ### Additional Feature
     - Security for user accounts (2 factor authentication, displaying of user sessions (log-ins))
