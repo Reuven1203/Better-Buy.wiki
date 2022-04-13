@@ -172,5 +172,36 @@ Test Cases:
 	
 
 # Meeting Minutes 
-## Meeting Minutes #6 
+## Meeting Minutes #6 5.04.2022
+
+
+### 8:00pm - 8:10pm
+***
+Quick discussion on Sprint #3
+
+### 8:05pm - 8:15pm
+***
+Discussion on remaining features and tasks:
+* What needs to be added
+* What needs to be fixed
+* Going over some queries
+
+Assingning remaining features and tasks.
+
+### 8:10pm - 8:25pm
+***
+Going over the logistic for the presentation. 
+* Powerpoint Layout 
+* Key things to present
+* Who wants to present
+* Demo
+
+### 8:25pm - 8:30pm
+***
+Closing remarks:
+* Making sure everyone knows what they need to do.
+* Setting some early deadlines due to end of semester work load. 
+
+
+
 
