@@ -36,6 +36,9 @@
 | Alternative: Add item to cart by modal | If the shopping cart icon is not working or the user does not want to click on it, the user can click on the item where they can view more information and on the modal that appears, there will be a shopping cart button that they can click and it will add the item to the cart. If it is not added to the cart, this means that there is a problem with the website. | | | 
 | Looking at cart | Clicking the shopping cart will display all the items that were added to the cart. It will also display the total of the items. If nothing is displayed, there are no items in the cart or the cart is broken. | | |
 | Proceed to Checkout | Clicking **Proceed to Checkout** will direct the client to the Checkout page where they can enter their information to complete a purchase. If after clicking the button, they are not brought to the checkout page, then there is an error. No alternative to get to the checkout page. | | |
+Test Cases: 
+- Add an item to the shopping cart then log in with a seller account and change the item name. The item in the clients shopping cart will have a different name. (Good)
+- Add an item to the shopping cart then log in with a seller account and change the item name. The item in the clients shopping cart will have the same name. (Good) (Bad)
 
 ***
 
@@ -46,6 +49,9 @@
 | --------------- | --------------- | --------------- | --------------- | --------------- | 
 | Checkout page | On the checkout page, clients will enter their information, address, and credit card info. | | | 
 | Confirming the order | After all the user information is added, the client can click on **Confirm Order** and be brought back to the home page. If they are not brought back to the home page then something has gone wrong with the website. | | | 
+Test Cases: 
+- Leave fields empty for the users information and they will not be able to confirm their order (Bad)
+- Fill every field for the users information and they will be able to confirm their order (Good)
 
 ***
 
@@ -58,13 +64,18 @@
 | Enabling | When the user clicks the **Enable** button, they must enter their password for security. If the password is incorrect, they will not be able to enable it until they enter the correct one. | | | 
 | After enabling | After it is enabled, a QR code will appear. The user must take their phone and scan the QR code with an authenticator app. In the case that the user's phone is lost, they will be given a list of recovery codes that can be entered to recovery the user's account. The user must write down or save these codes | | |
 | Disabling | If a user no longer wishes to use 2 factor authentication, they can click on the **Disable** button. If it is not disabled then an error has occured. | | |
+Test Cases: 
+- Input incorrect password and the user will not be able to enable 2 factor authentication (Bad)
+- Input correct password and the user will be able to enable 2 factor authentication (Good) 
 
 | Step | Acceptance Requirements | Results | Pass/Fail | Tester |
 | --------------- | --------------- | --------------- | --------------- | --------------- | 
 | Sessions | Under the 2 Factor Authentication section, there will be a **Browser Sessions** section. The sessions will display the device, browser, and IP of the user logged in. Users can view the sessions where they are logged in and in the case where they don't recognize the location of the log in, they can click **Log Out Other Browser Sessions**. User's will need to enter their password for security and to confirm the logging out of all sessions. | | |
 | Logging out of sessions | Users can view the sessions where they are logged in and in the case where they don't recognize the location of the location, they can click **Log Out Other Browser Sessions **. User's will need to enter their password for security and to confirm the logging out of all sessions and if the password I incorrect, they will not be able to log out of sessions. | | |
 | Done | If the password is correct, they will receive a small message saying **Done.** that will confirm that the logging out is complete. Note: Performing this should not log the user out of their current session. Their session will be the only one that remains active. | | |
-
+Test Cases: 
+- Input incorrect password and the user will not be able to clear sessions
+- Input correct password and the user will be able to enable clear sessions
 
 ### Continuous Integration
     Automated and Continuous Integration was achieved by using SemaphoresCI -> https://github.com/semaphoreci-demos.
