@@ -34,11 +34,11 @@
 | --------------- | --------------- | --------------- | --------------- | --------------- | 
 | Add item by clicking cart icon |  Say a user was looking to purchase a phone and they are on the phone category page. They hover over the phone and click the shopping cart icon. This should add the item to the shopping cart. If this does not work, the user can try the alternative since there is a problem with the button. |  | | 
 | Alternative: Add item to cart by modal | If the shopping cart icon is not working or the user does not want to click on it, the user can click on the item where they can view more information and on the modal that appears, there will be a shopping cart button that they can click and it will add the item to the cart. If it is not added to the cart, this means that there is a problem with the website. | | | 
-| Looking at cart | Clicking the shopping cart will display all the items that were added to the cart. It will also display the total of the items. If nothing is displayed, there are no items in the cart or the cart is broken. | | |
+| Looking at cart | Clicking the shopping cart will display all the items that were added to the cart. It will also display the total of the items. If nothing is displayed, there are no items in the cart or the cart is broken. If the shopping cart is empty and the client wishes to view it, they will not be able to see anything. | | |
 | Proceed to Checkout | Clicking **Proceed to Checkout** will direct the client to the Checkout page where they can enter their information to complete a purchase. If after clicking the button, they are not brought to the checkout page, then there is an error. No alternative to get to the checkout page. | | |
 Test Cases: 
 - Add an item to the shopping cart then log in with a seller account and change the item name. The item in the clients shopping cart will have a different name. (Good)
-- Add an item to the shopping cart then log in with a seller account and change the item name. The item in the clients shopping cart will have the same name. (Good) (Bad)
+- Add an item to the shopping cart then log in with a seller account and change the item name. The item in the clients shopping cart will have the same name. (Bad)
 
 ***
 
