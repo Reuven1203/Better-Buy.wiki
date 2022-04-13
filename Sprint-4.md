@@ -81,6 +81,10 @@ Test Cases:
     Automated and Continuous Integration was achieved by using SemaphoresCI -> https://github.com/semaphoreci-demos.
     The Continuous Integration is set up to follow the workflow in the image below. The workflow runs for very commit and verifies every PR.
 <img width="489" alt="Screen Shot 2022-04-13 at 1 58 33 AM" src="https://user-images.githubusercontent.com/35436139/163110100-daddec3b-336e-46e0-b5fb-765b04cb2057.png">
+<img width="905" alt="Screen_Shot_2022-04-13_at_1 53 15_AM" src="https://user-images.githubusercontent.com/35436139/163193307-4befc210-aecb-4cf7-835e-f8b3a86904aa.png">
+<img width="923" alt="Screen_Shot_2022-04-13_at_1 54 16_AM" src="https://user-images.githubusercontent.com/35436139/163193321-84b56e1f-ea5f-426b-b573-60494d1ef4d2.png">
+<img width="1266" alt="Screen_Shot_2022-04-13_at_1 54 37_AM" src="https://user-images.githubusercontent.com/35436139/163193334-bbe3e0e4-da57-404d-aed3-8b7e81304174.png">
+
     
 
 
