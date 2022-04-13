@@ -68,6 +68,9 @@
 
 ### Continuous Integration
     Automated and Continuous Integration was achieved by using SemaphoresCI -> https://github.com/semaphoreci-demos.
+    The Continuous Integration is set up to follow the workflow in the image below. The workflow runs for very commit and verifies every PR.
+<img width="489" alt="Screen Shot 2022-04-13 at 1 58 33 AM" src="https://user-images.githubusercontent.com/35436139/163110100-daddec3b-336e-46e0-b5fb-765b04cb2057.png">
+    
 
 
 ### PHP Unit Tests
