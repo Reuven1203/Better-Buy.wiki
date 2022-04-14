@@ -74,9 +74,6 @@ Test Cases:
 - Input incorrect password and the user will not be able to enable 2 factor authentication (Bad)
 - Input correct password and the user will be able to enable 2 factor authentication (Good) 
 
-***
-[#106](https://github.com/Reuven1203/TeamF_SOEN341Project2022/issues/106)
-### Test 4
     Add extra functionalities to user accounts for security
 | Step | Acceptance Requirements | Results | Pass/Fail | Tester |
 | --------------- | --------------- | --------------- | --------------- | --------------- | 
