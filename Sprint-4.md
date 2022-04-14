@@ -74,7 +74,8 @@ Test Cases:
 - Input incorrect password and the user will not be able to enable 2 factor authentication (Bad)
 - Input correct password and the user will be able to enable 2 factor authentication (Good) 
 
-    Add extra functionalities to user accounts for security
+
+
 | Step | Acceptance Requirements | Results | Pass/Fail | Tester |
 | --------------- | --------------- | --------------- | --------------- | --------------- | 
 | Sessions | Under the 2 Factor Authentication section, there will be a **Browser Sessions** section. The sessions will display the device, browser, and IP of the user logged in. Users can view the sessions where they are logged in and in the case where they don't recognize the location of the log in, they can click **Log Out Other Browser Sessions**. User's will need to enter their password for security and to confirm the logging out of all sessions. | | |
