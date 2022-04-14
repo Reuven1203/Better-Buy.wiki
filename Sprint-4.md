@@ -27,6 +27,7 @@
     The scale that we will be using when assigning story points is [1, 2, 3, 5, 8, 13, 21].
 
 ### Acceptance Test Suites
+### Test 1
 [#52](https://github.com/Reuven1203/TeamF_SOEN341Project2022/issues/52)
 
     As a customer, I want to be able to add items to my shopping cart so that I can checkout my items
@@ -43,6 +44,7 @@ Test Cases:
 
 ***
 
+### Test 2
 [#93](https://github.com/Reuven1203/TeamF_SOEN341Project2022/issues/93)
 
     As a customer, I want to be able to checkout and complete my purchase with my payment information
@@ -57,6 +59,7 @@ Test Cases:
 
 ***
 
+### Test 3
 [#106](https://github.com/Reuven1203/TeamF_SOEN341Project2022/issues/106)
 
     Add extra functionalities to user accounts for security
@@ -71,6 +74,10 @@ Test Cases:
 - Input incorrect password and the user will not be able to enable 2 factor authentication (Bad)
 - Input correct password and the user will be able to enable 2 factor authentication (Good) 
 
+***
+[#106](https://github.com/Reuven1203/TeamF_SOEN341Project2022/issues/106)
+### Test 4
+    Add extra functionalities to user accounts for security
 | Step | Acceptance Requirements | Results | Pass/Fail | Tester |
 | --------------- | --------------- | --------------- | --------------- | --------------- | 
 | Sessions | Under the 2 Factor Authentication section, there will be a **Browser Sessions** section. The sessions will display the device, browser, and IP of the user logged in. Users can view the sessions where they are logged in and in the case where they don't recognize the location of the log in, they can click **Log Out Other Browser Sessions**. User's will need to enter their password for security and to confirm the logging out of all sessions. | | |
