@@ -26,7 +26,7 @@
     The scale that we will be using when assigning story points is [1, 2, 3, 5, 8, 13, 21].
 
 ### Acceptance Test Suites
-
+### Test 1
     (#37) - As a user, I want to be able to see the description of an item once I select it so that I can learn more about the item.
 [#37](https://github.com/Reuven1203/TeamF_SOEN341Project2022/issues/37)
 
@@ -36,6 +36,7 @@
 | 2 | When they click on the phone they would like to get info on, a window (modal) will pop-up with more info. If the window does not pop-up then the item has not been properly linked. | | | 
 | 3 | The window will display the **info** of the item in more detail and the user will be able to make a decision on that item. | | |
 
+### Test 2
     (#55) - As a customer, I want to able to browse Items so that I can look for items that interest me.
 [#55](https://github.com/Reuven1203/TeamF_SOEN341Project2022/issues/55)
 
@@ -46,6 +47,7 @@
 | 3 | Now they will be able to select the category they will like to browse. If they select laptops for example and the page is not redirected to the laptops page with the list of laptops then an error has occurred. | | |
 | 4 | The final result will be able to go to any category and view all items. | | |
 
+### Test 3
     (#56) - As a customer, I want to be able to create and manage my account because I want to save or change my information for future logins.
 [#56](https://github.com/Reuven1203/TeamF_SOEN341Project2022/issues/56)
 
@@ -59,6 +61,7 @@
 | 6 | In the case that they forgot their password, they can reset it by clicking "Forgot Password" and entering their email. | | |
 | 7 | If they click to view their profile, they will get the chance to change their password by entering a password that meets the requirements. | | |
 
+### Test 4
     (#57) - As a user, I want to see the price of the item once I select it.
 [#57](https://github.com/Reuven1203/TeamF_SOEN341Project2022/issues/57)
 
@@ -68,6 +71,7 @@
 | 2 |  When they click on the phone they would like to get info on, a window (modal) will pop-up with more info. If the window does not pop-up then the item has not been properly linked. | | | 
 | 3 | The window will display the **price** of the item in more detail and the user will be able to make a decision on that item. | | |
 
+### Test 5
     (#62) - As a seller, I want to add and manage my items for sale so that customers can see my products.
 [#62](https://github.com/Reuven1203/TeamF_SOEN341Project2022/issues/62)
 
@@ -78,6 +82,7 @@
 | 3 | When entering the Name, Brand, Price, Image, Stock, Description, and Category of the product, all fields must be filled and the price field must have a number. If not, an error message will appear. Click 'Create' to add the product. | | |
 | 4 | You will also be able to edit products and delete them. When deleting them, they will disappear from the list and when editing them, the changes will appear after saving them. | | |
 
+### Test 6
     (#63) - As an Admin, I want to manage users' and sellers' profile so that I can monitor all accounts and products.
 [#63](https://github.com/Reuven1203/TeamF_SOEN341Project2022/issues/63)
 
@@ -88,6 +93,7 @@
 | 3 | Upon clicking on the 'Products' button, you will be presented with a table containing all of the individual products listed on the website, including name, price, stock number, image and two buttons 'Edit' and 'Delete'. The 'Delete' button will remove a product from the table and completely from the database, and the 'Edit' button will bring you to a page to alter attributes of the product. On top of the table is a big green button named 'Add Product' which will add a product to the table and database. If you do not have permission to execute you will see an error. | | |
 | 4 | Upon clicking on the 'Users' button, you will be presented with a table containing all of the individual users listed on the website, including name, email, role, and two buttons 'Edit' and 'Delete'. The 'Delete' button will remove a user from the table and completely from the database, and the 'Edit' button will bring you to a page to alter attributes of the user. If you do not have permission to execute you will see an error. | | |
 
+### Test 7
     (#64) - As a seller, I want to post advertisements for my products so that customers can see and buy my products.
 [#64](https://github.com/Reuven1203/TeamF_SOEN341Project2022/issues/64)
 
