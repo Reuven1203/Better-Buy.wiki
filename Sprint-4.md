@@ -105,6 +105,8 @@ Test Cases:
           
 <img width="1235" alt="Screen Shot 2022-04-13 at 1 01 53 AM" src="https://user-images.githubusercontent.com/35436139/163103858-39fbd269-1686-43d5-a5ed-c559771cadf1.png">
 
+    When running unit tests on specific files or classes, the VSCode plugin **PHPUnit** has a command that runs a specific test. After it is installed, open the command pallet and type 'PHPUnit Test' and the results will print in the terminal.
+
 ### Static Analysis
 [Psalm](https://psalm.dev)
 
