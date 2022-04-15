@@ -105,6 +105,20 @@ Test Cases:
           
 <img width="1235" alt="Screen Shot 2022-04-13 at 1 01 53 AM" src="https://user-images.githubusercontent.com/35436139/163103858-39fbd269-1686-43d5-a5ed-c559771cadf1.png">
 
+### Static Analysis
+[Psalm](https://psalm.dev)
+
+    The static analysis tool that was used for our project is Psalm. Psalm wa used for the static analysis of our code due to its ease of setup/use and that it works well with large amounts of code. 
+    Steps to install Psalm for our repository:
+    1. Open an integrated terminal for the ‘project341’ folder.
+    2. Run the following command in the terminal:
+        composer require --dev vimeo/psalm
+        ./vendor/bin/psalm --init
+        ./vendor/bin/psalm
+
+    3. The results of this test will appear in the terminal and you are then prompted with the option to automatically fix some of the issues in the code.
+
+
 
 ***
 
