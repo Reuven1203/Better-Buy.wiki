@@ -16,3 +16,7 @@
 
 * [Burndown Chart](https://github.com/Reuven1203/TeamF_SOEN341Project2022/wiki/Burndown-Chart)
 
+**Diagrams**
+
+* [Diagrams](https://github.com/Reuven1203/TeamF_SOEN341Project2022/wiki/Diagrams)
+
